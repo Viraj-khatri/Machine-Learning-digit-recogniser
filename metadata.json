@@ -1,0 +1,18 @@
+{
+    "tfjsVersion": "1.7.4",
+    "tmVersion": "2.4.12",
+    "packageVersion": "0.8.4-alpha2",
+    "packageName": "@teachablemachine/image",
+    "timeStamp": "2026-03-25T10:45:20.704Z",
+    "userMetadata": {},
+    "modelName": "tm-my-image-model",
+    "labels": [
+        "class0",
+        "class1",
+        "class2",
+        "class3",
+        "class4",
+        "class5"
+    ],
+    "imageSize": 224
+}
